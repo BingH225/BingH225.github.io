@@ -175,6 +175,7 @@ async function startStaticHome() {
   if (href) {
     const entry = $(".chat-entry");
     entry.href = href;
+    entry.querySelector(".chat-entry-label").textContent = text(content.chat_label).trim() || "Talk to me";
     entry.hidden = false;
   }
   initHome();

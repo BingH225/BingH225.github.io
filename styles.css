@@ -182,7 +182,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 }
 @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, .6); } 70% { box-shadow: 0 0 0 8px rgba(255, 255, 255, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); } }
 body:not([data-route="home"]) .home-only { display: none; }
-body[data-route="chat"] .topbar { display: none; }
+body:is([data-route="chat"], [data-route="talk"]) .topbar { display: none; }
 
 /* ---------- views ---------- */
 .view { animation: fade-in .5s var(--ease); }
@@ -442,6 +442,27 @@ body[data-route="chat"] .topbar { display: none; }
 .send[disabled] { opacity: .35; cursor: default; filter: grayscale(.4); }
 .send svg { width: 18px; height: 18px; transform: translateX(-1px); }
 
+.visitor-view { grid-template-columns: minmax(0, 1fr); max-width: 800px; }
+.visitor-view .head-name { margin: 0 0 3px; overflow-wrap: anywhere; }
+.visitor-view .chat-head .icon-btn { flex: none; }
+.visitor-view .composer textarea { min-width: 0; font-size: 16px; }
+.visitor-view .send { flex: none; }
+.visitor-view .typing-row { align-items: center; }
+.visitor-remaining {
+  flex: none; border-radius: 999px; padding: 3px 9px;
+  background: var(--line); color: var(--ink-2); font-size: 12px;
+}
+.visitor-remaining:empty { display: none; }
+.visitor-controls {
+  display: grid; justify-items: center; gap: 8px; padding: 0 12px 6px;
+}
+.visitor-controls:has(> :not([hidden])) { padding-top: 6px; }
+.visitor-controls:not(:has(> :not([hidden]))) { display: none; }
+.visitor-controls #visitor-challenge { width: 100%; display: grid; justify-items: center; }
+.visitor-notice { margin: 0; text-align: center; font-size: 14px; color: var(--ink-2); }
+.visitor-view .chat:not(:has(.composer:not([hidden]))) .messages:has(.msg-stream:empty) { flex: 0; padding: 0; }
+.visitor-view .chat:not(:has(.composer:not([hidden]))) .visitor-controls { margin: auto 0; }
+
 .scrim { position: fixed; inset: 0; background: rgba(0, 0, 0, .35); z-index: 30; backdrop-filter: blur(2px); }
 .only-mobile { display: none; }
 
@@ -477,6 +498,7 @@ body[data-route="chat"] .topbar { display: none; }
   .only-mobile { display: inline-grid; }
   .bubble { max-width: 82%; }
   .composer { margin: 6px 8px calc(8px + env(safe-area-inset-bottom)); }
+  .visitor-view .chat-head { gap: 8px; }
   .jump { bottom: 80px; }
 }
 

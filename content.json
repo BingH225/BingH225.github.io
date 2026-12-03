@@ -7,6 +7,7 @@
   "about-lead": "",
   "about-body": "",
   "contact-lead": "",
+  "chat_label": "Talk to me",
   "hero-meta": [
     "新加坡 · 上海",
     "Agent 算法 · 后训练 RL",
@@ -95,5 +96,6 @@
       "label": "github.com/BingH225",
       "href": "https://github.com/BingH225"
     }
-  ]
+  ],
+  "chat_url": "https://nearside.dpdns.org/#/talk"
 }
