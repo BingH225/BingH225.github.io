@@ -1,0 +1,99 @@
+{
+  "name": "YZ",
+  "hero-eyebrow": "Agent · RL · Harness",
+  "hero-title": "Agents, end to end",
+  "hero-lede": "从数据底座、工具编排到评测和后训练 RL，让模型在真实业务里把事做完、做对",
+  "portrait": "YZ",
+  "about-lead": "",
+  "about-body": "",
+  "contact-lead": "",
+  "hero-meta": [
+    "新加坡 · 上海",
+    "Agent 算法 · 后训练 RL",
+    "NUS 硕士"
+  ],
+  "now": [
+    {
+      "label": "在读",
+      "text": "新加坡国立大学 · 生物医学信息学硕士"
+    },
+    {
+      "label": "在做",
+      "text": "Nearside：双生循环 Personal Agent"
+    },
+    {
+      "label": "在投",
+      "text": "SmartStress（IEEE JBHI）与 MoCA（IJCV）"
+    }
+  ],
+  "timeline": [
+    {
+      "period": "2026.08 — 2026.11",
+      "title": "Agent 算法实习生 · 蔚来（上海）",
+      "description": "数据底座、MCP 工具、ReAct 单 Agent 编排与评测体系"
+    },
+    {
+      "period": "2026.03 — 2026.06",
+      "title": "大模型算法实习生 · EchoTik（新加坡）",
+      "description": "工具调用 Agent、LoRA SFT 冷启动与 GSPO 强化学习"
+    },
+    {
+      "period": "2025.08 — 2027.03",
+      "title": "新加坡国立大学 · 生物医学信息学（分析方向）硕士",
+      "description": "QS 2026 第 8"
+    },
+    {
+      "period": "2024.03 — 2025.06",
+      "title": "AI 数字化转型实习生 · 默克（上海）",
+      "description": "专业文档多语言翻译校验的 Agentic RAG 系统"
+    },
+    {
+      "period": "2021.09 — 2025.06",
+      "title": "上海大学 · 信息与计算科学学士",
+      "description": "211"
+    }
+  ],
+  "projects": [
+    {
+      "tag": "Agent",
+      "year": "2026",
+      "title": "换电站智能定价 Agent",
+      "description": "Query-to-SQL 加轻量 ReAct，3 轮内完成取数、校验、撰写；单份区域经营报告从约 1 人天缩短到 10 分钟以内"
+    },
+    {
+      "tag": "多模态",
+      "year": "2026",
+      "title": "多模态电商问答 Agent",
+      "description": "Qwen3-VL-8B 动态路由直接回答、电商 RAG 与网络检索；SFT 加 GSPO 后训练，端到端精度从 32.4% 提升到 87.7%"
+    },
+    {
+      "tag": "论文",
+      "year": "2026",
+      "title": "SmartStress",
+      "description": "第一作者，IEEE JBHI 在投。融合可穿戴 ECG 压力识别与智能体推理，提供实时、可解释的心理健康支持"
+    },
+    {
+      "tag": "Benchmark",
+      "year": "2026",
+      "title": "MoCA",
+      "description": "核心作者，IJCV 在投。首个多模态隐式社会认知评测基准，3,108 条样本，已在 HuggingFace 开源，月均下载 5,000+"
+    },
+    {
+      "tag": "AI",
+      "year": "2026",
+      "title": "Nearside",
+      "description": "双生循环 Personal Agent。Inside，只属于我的知己，会记事、会反思，Outside，替我对外说话的分身。长期记忆、夜间反思、多角色卡"
+    }
+  ],
+  "interests": [],
+  "links": [
+    {
+      "label": "yongzheng.ji2255@gmail.com",
+      "href": "mailto:yongzheng.ji2255@gmail.com"
+    },
+    {
+      "label": "github.com/BingH225",
+      "href": "https://github.com/BingH225"
+    }
+  ]
+}
