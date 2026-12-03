@@ -1,3 +1,3 @@
 # YZ
 
-Personal homepage, published with GitHub Pages: https://binghh225.github.io
+Personal homepage, published with GitHub Pages: https://bingh225.github.io
