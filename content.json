@@ -59,13 +59,19 @@
       "tag": "Agent",
       "year": "2026",
       "title": "换电站智能定价 Agent",
-      "description": "Query-to-SQL 加轻量 ReAct，3 轮内完成取数、校验、撰写；单份区域经营报告从约 1 人天缩短到 10 分钟以内"
+      "description": "报告检索、下钻、分析 MCP 工具封装。自建多轮评测集，核心数值可验证。搭建长程定价 RL 环境，把难以评测的调价任务转化为程序可验证的 RL 奖励"
     },
     {
       "tag": "多模态",
       "year": "2026",
       "title": "多模态电商问答 Agent",
       "description": "Qwen3-VL-8B 动态路由直接回答、电商 RAG 与网络检索；SFT 加 GSPO 后训练，端到端精度从 32.4% 提升到 87.7%"
+    },
+    {
+      "tag": "后训练",
+      "year": "2026",
+      "title": "心理对话危机识别",
+      "description": "Qwen3.5-9B 对比样本 SFT 加阈值校准，CRADLE-Dialogue 漏检较上一版少约三成，F1 0.883，接近 DeepSeek-V4.1-Flash"
     },
     {
       "tag": "论文",
@@ -83,7 +89,7 @@
       "tag": "AI",
       "year": "2026",
       "title": "Nearside",
-      "description": "双生循环 Personal Agent。Inside，只属于我的知己，会记事、会反思，Outside，替我对外说话的分身。长期记忆、夜间反思、多角色卡"
+      "description": "双生循环 Personal Agent。Inside 有长期记忆，可以让它记住、忘掉，聊天随时能插话改口。Outside 是看不到私人记忆的对外分身"
     }
   ],
   "interests": [],
