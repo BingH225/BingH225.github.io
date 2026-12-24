@@ -85,9 +85,16 @@ function render(content) {
   renderList("timeline", content.timeline, (row, item) => renderFields(row, {
     time: item?.period, h3: item?.title, p: item?.description,
   }));
-  renderList("projects", content.projects, (row, item) => renderFields(row, {
-    ".tag": item?.tag, ".year": item?.year, h3: item?.title, p: item?.description,
-  }));
+  renderList("projects", content.projects, (row, item) => {
+    renderFields(row, { ".tag": item?.tag, ".year": item?.year, h3: item?.title, p: item?.description });
+    const href = text(item?.href).trim();
+    if (/^https?:\/\//i.test(href)) {
+      const link = document.createElement("a");
+      link.href = href;
+      link.textContent = text(item.title);
+      row.querySelector("h3").replaceChildren(link);
+    }
+  });
   renderList("interests", content.interests, (row, item) => { row.textContent = text(item); });
   renderList("links", content.links, (row, item) => {
     renderFields(row, { span: item?.label });

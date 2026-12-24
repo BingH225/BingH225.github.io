@@ -269,6 +269,9 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .year { font: 12px var(--mono); color: var(--ink-3); }
 .card h3 { margin: 0 0 6px; font-size: 19px; letter-spacing: -.01em; }
 .card p { margin: 0; color: var(--ink-2); font-size: 15px; }
+.card:has(h3 a) { position: relative; }
+.card h3 a::before { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+.card h3 a::after { content: " \2197\FE0E"; color: var(--accent); }
 
 .chips { display: flex; flex-wrap: wrap; gap: 10px; }
 .chip {
